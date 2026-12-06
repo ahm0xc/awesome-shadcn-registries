@@ -3,7 +3,7 @@
 A curated list of shadcn-compatible registries — places you can point
 `npx shadcn@latest add` at to pull in components, blocks, and themes.
 
-**53 registries**, each verified against its own `r/registry.json` endpoint. Install
+**52 registries**, each verified against its own `r/registry.json` endpoint. Install
 instructions live on each project's site; links go straight there.
 
 ### Legend
@@ -29,7 +29,6 @@ instructions live on each project's site; links go straight there.
 - [Arc UI](https://uiarc.dev/) · `Pro` — 246 animated components and 130 blocks, structured so agents can install them.
 - [chanhdai components](https://chanhdai.com/components) — 49 individually crafted pieces, from an Apple hello effect to haptics.
 - [coss ui](https://coss.com/ui) — 53 Base UI primitives, the library behind Cal.com, plus chat UI and 530 particles.
-- [Cubby UI](https://www.cubby-ui.dev/) — Base UI components with unusual care: text morph, circular slider, QR code.
 - [Fluid Functionalism](https://www.fluidfunctionalism.com/) — 37 components sharing one motion system, in Radix and Base UI flavours.
 - [Gauge UI](https://www.gauge-ui.dev/) — composable SVG gauge primitives: speedometers, dials, meters and clocks from arcs, ticks, zones and needles.
 - [Iconiq UI](https://iconiqui.com/) — 79 components with restrained motion, plus a drag-to-build bento grid editor.
