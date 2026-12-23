@@ -3,7 +3,7 @@
 A curated list of shadcn-compatible registries — places you can point
 `npx shadcn@latest add` at to pull in components, blocks, and themes.
 
-**52 registries**, each verified against its own `r/registry.json` endpoint. Install
+**53 registries**, each verified against its own `r/registry.json` endpoint. Install
 instructions live on each project's site; links go straight there.
 
 ### Legend
@@ -60,6 +60,7 @@ instructions live on each project's site; links go straight there.
 - [8bitcn/ui](https://www.8bitcn.com/) — the whole shadcn catalogue in pixel-art 8-bit, plus game interfaces.
 - [Bevel](https://bevel-ui.vercel.app/) — 50 skeuomorphic controls, each modelled on a real patented object.
 - [Fabric Kit](https://fabrickit.org/docs) — 92 components and variants built on three effects: fabric, dither and goo.
+- [Glass Liquid Glass](https://glassapp.dev/liquid-glass) — iOS-style glass surfaces, buttons, tab bars, menus and sliders with refraction, plus progressive blur.
 - [LiquiKit](https://liquikit.dev/) — liquid glass controls with physically based refraction.
 - [Liquid Glass](https://liquidglass.onemorethink.dev/) — 14 controls drawn in WebGL2 by one shared renderer, with a plain CSS fallback.
 - [nostalgia-ui](https://www.nostalgia-ui.com/) — Mac OS 9 components in pure CSS, zero image assets.
