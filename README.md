@@ -31,6 +31,7 @@ instructions live on each project's site; links go straight there.
 - [coss ui](https://coss.com/ui) — 53 Base UI primitives, the library behind Cal.com, plus chat UI and 530 particles.
 - [Fluid Functionalism](https://www.fluidfunctionalism.com/) — 37 components sharing one motion system, in Radix and Base UI flavours.
 - [Gauge UI](https://www.gauge-ui.dev/) — composable SVG gauge primitives: speedometers, dials, meters and clocks from arcs, ticks, zones and needles.
+- [HeroUI Editor](https://heroui-editor.tszones.com) — Toolbars, menus and block styles for a Lexical-based rich text editor built with HeroUI v3 components.
 - [Iconiq UI](https://iconiqui.com/) — 79 components with restrained motion, plus a drag-to-build bento grid editor.
 - [ikada](https://sproutboat.com/ikada/) — 42 components and 11 dashboard blocks, the same files behind Sproutboat.
 - [Keyframery](https://keyframery.com/) — 63 animated components for Vercel UI SDK, with motion in plain CSS.
