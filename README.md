@@ -36,6 +36,7 @@ instructions live on each project's site; links go straight there.
 - [Keyframery](https://keyframery.com/) — 63 animated components for Vercel UI SDK, with motion in plain CSS.
 - [Optics](https://optics.agusmayol.com.ar/) — a Base UI design system that doubles as a handbook on type, colour and accessibility.
 - [Pesto UI](https://pestoui.vercel.app/) · `Pre-release` — warm-neutral design system with product patterns, charts and meters.
+- [React MotionKit](https://reactmotionkit.com/docs/components) · `Pro` — app controls that react to the hand: tables, pickers and drawers with a calm, lively or playful setting; 39 pieces free.
 - [Siteplane UI](https://ui.siteplane.io/docs/components) · `Pro` — 115 components extending shadcn/ui, with Pro patterns on a keyed registry.
 - [SortUI](https://sortui.dev/docs/components) · `Pro` — 65 components with strong AI-chat coverage; landing sections are paid.
 - [SPEC-01/HARDWARE](https://spec-01.vercel.app/) — 61 hardware-skin controls for Vercel UI SDK: keys, knobs, dials, LCDs.
